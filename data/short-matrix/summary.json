@@ -1,0 +1,20 @@
+{
+  "model": "anthropic/claude-opus-4.8",
+  "command_updates": {
+    "cases": 5,
+    "mid_system_semantic": "0/5",
+    "system_reminder_semantic": "0/5",
+    "plain_user_semantic": "0/5"
+  },
+  "state_updates": {
+    "cases": 5,
+    "mid_system_semantic": "5/5",
+    "system_reminder_semantic": "4/5",
+    "plain_user_semantic": "0/5"
+  },
+  "all_cases_exact_output": {
+    "mid_system": "4/10",
+    "system_reminder": "4/10",
+    "plain_user": "0/10"
+  }
+}
